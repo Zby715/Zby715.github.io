@@ -13,11 +13,11 @@ title                    : "Baoyue Zhang"
 title_separator          : "-"
 name                     : &name "Baoyue Zhang(张宝月)"
 
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://academicpages.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
+description              : &description "Baoyue Zhang's academic portfolio in neuromorphic vision and embodied AI"
+url                      : "https://zby715.github.io" # The base hostname & protocol for this GitHub Pages site
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "Zby715/Zby715.github.io"
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
@@ -26,8 +26,8 @@ author:
   avatar           : "profile.png"
   name             : "Baoyue Zhang"
   pronouns         : #"she"  
-  bio              : "Ph.D Student"
-  location         : "Beijing,China"
+  bio              : "Ph.D. Student"
+  location         : "Beijing, China"
   employer         : "Peking University"
   uri              : # URL
   email            : "byzhang@stu.pku.edu.cn" 
@@ -51,7 +51,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "https://github.com/Zby715"
+  github           : "Zby715"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
