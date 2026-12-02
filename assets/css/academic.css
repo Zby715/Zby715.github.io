@@ -69,12 +69,6 @@ input:focus-visible {
     flex-basis: 100%;
     width: 100%;
   }
-  #navbar .navbar-collapse-main:not(.show) {
-    display: none !important;
-  }
-  #navbar .navbar-collapse-main.show {
-    display: block !important;
-  }
   #navbar .navbar-menu-list {
     flex-direction: column !important;
     align-items: stretch;
@@ -960,5 +954,17 @@ html[data-theme="dark"] .project-achievements {
     display: block;
     max-width: 180px;
     width: 100%;
+  }
+}
+
+/* Match the theme's layer so its important desktop rule cannot expose a closed menu. */
+@layer components {
+  @media (max-width: 760px) {
+    #navbar .navbar-collapse-main:not(.show) {
+      display: none !important;
+    }
+    #navbar .navbar-collapse-main.show {
+      display: block !important;
+    }
   }
 }
