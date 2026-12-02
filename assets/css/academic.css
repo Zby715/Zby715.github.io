@@ -968,3 +968,16 @@ html[data-theme="dark"] .project-achievements {
     }
   }
 }
+
+.university-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  white-space: nowrap;
+}
+.university-emblem {
+  width: 1.55em;
+  height: 1.55em;
+  flex: none;
+  object-fit: contain;
+}

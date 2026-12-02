@@ -18,3 +18,5 @@ Intentional local theme overrides: `_includes/head.liquid` adds the site stylesh
 Google Scholar citation counts are a verified snapshot from 2026-12-02: SpikeReveal 18 and SpikeMM 2. No counts are inferred for entries without a displayed count. Coauthor links point to their verified academic profiles or project-linked GitHub pages. Typography uses the locally installed Tamil MN font, with serif fallbacks; no proprietary font files are distributed.
 
 Publication thumbnails use original research figures: FoveaWAM project figure 1; the Rapid Ghost Pedestrian Detection manuscript figure 1; SpikeReveal official repository `imgs/overview.png`; and SpikeMM arXiv figure 1.
+
+The Peking University emblem is the official red mark served by the university homepage: https://www.pku.edu.cn/pku_logo_red.png.
