@@ -41,9 +41,9 @@ Project lead. Visual perception and flight control in simulation and real enviro
 
 - Outstanding Graduate, Dalian City, 2024.
 - Outstanding Graduate, Dalian University of Technology, 2024.
-- 🥇 National Champion, RoboMaster UAV Smart Perception Competition, 2022. 🏆🏆🏆
-- 🥈 Second place, Huawei ICT Competition, national level. 🏆
-- 🥉 7th place, “Intelligent Flying” UAV Smart Perception Competition, 2021. 🏆
+- 🏆 National Champion, RoboMaster UAV Smart Perception Competition, 2022. 🥇
+- 🏆 Second place, Huawei ICT Competition, national level. 🥈
+- 🏆 7th place, “Intelligent Flying” UAV Smart Perception Competition, 2021. 🥉
 
 ## Publications
 

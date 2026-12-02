@@ -13,8 +13,8 @@ nav_order: 2
 This project focuses on developing a system for UAVs to autonomously detect and navigate circular obstacles in both simulated and real-world environments using deep visual perception and intelligent flight control.  
 **Key Achievements**:
 
-- 🥇 National Champion in the 2022 Robomaster UAV Smart Perception Competition 🏆🏆🏆
-- 🥉 7th place in the 2021 "Intelligent Flying" UAV Smart Perception Competition (only undergraduate award-winning team) 🏆
+- 🏆 National Champion in the 2022 Robomaster UAV Smart Perception Competition 🥇
+- 🏆 7th place in the 2021 "Intelligent Flying" UAV Smart Perception Competition (only undergraduate award-winning team) 🥉
 
 ### Dynamic Obstacle Avoidance System for UAVs Using Event Cameras and Spiking Neural Networks (2022 - 2023)
 
@@ -22,7 +22,7 @@ This project focuses on developing a system for UAVs to autonomously detect and 
 In this project, the dynamic detection of high-speed obstacles was enhanced by leveraging event cameras and deep learning algorithms, including Convolutional Neural Networks (CNN) and Spiking Neural Networks (SNN).  
 **Key Achievements**:
 
-- 🥈 Second place in the Huawei ICT Competition (National Level) 🏆
+- 🏆 Second place in the Huawei ICT Competition (National Level) 🥈
 
 ## Research Experience
 
