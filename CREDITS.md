@@ -20,3 +20,5 @@ Google Scholar citation counts are a verified snapshot from 2026-12-02: SpikeRev
 Publication thumbnails use original research figures: FoveaWAM project figure 1; the Rapid Ghost Pedestrian Detection manuscript figure 1; SpikeReveal official repository `imgs/overview.png`; and SpikeMM arXiv figure 1.
 
 The Peking University emblem is the official red mark served by the university homepage: https://www.pku.edu.cn/pku_logo_red.png.
+
+The Dalian University of Technology emblem is the official blue mark from the university’s emblem page: https://www.dlut.edu.cn/info/1364/35309.htm.
