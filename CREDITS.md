@@ -22,3 +22,7 @@ Publication thumbnails use original research figures: FoveaWAM project figure 1;
 The Peking University emblem is the official red mark served by the university homepage: https://www.pku.edu.cn/pku_logo_red.png.
 
 The Dalian University of Technology emblem is the official blue mark from the university’s emblem page: https://www.dlut.edu.cn/info/1364/35309.htm.
+
+SpikePhys and FocalEvents project pages reuse the research-page layout and CSS from https://foveawam.github.io/. The additional code reference supplied by the user is https://github.com/ArrebolBlack/ArrebolBlack.github.io. Project figures and numerical results are extracted from manuscripts supplied by the user; original documents are not part of the repository. FocalEvents author order and both corresponding-author designations were supplied directly by the user.
+
+Project-page Inter font: Rasmus Andersson, SIL Open Font License (included in each project assets directory). The Peking University wordmark preserves the proportions of the reference project’s university mark.

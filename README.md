@@ -11,6 +11,8 @@
 - `_pages/cv.md`：教育与研究经历。
 - `_bibliography/papers.bib`：论文数据；首页与 Publications 页面共用。
 - `_layouts/profile.liquid`：首页结构和教育信息。
+- `_data/featured_research.yml`：SpikePhys 与 FocalEvents 的项目入口、作者及缩略图。
+- `spikephys/`、`focalevents/`：两个独立静态项目页，编辑各目录的 `index.html`；交互在 `app.js`，样式在 CSS 文件中。
 - `assets/css/academic.css`：配色、字体、间距与手机布局。
 - `assets/img/profile.png`：保留的个人照片。
 
@@ -44,6 +46,10 @@ bundle exec al-folio upgrade overrides audit
 
 ## 字体与引用徽章
 
-优先使用设备已安装的 Tamil MN；未安装时回退到 Times New Roman / 宋体。源码不包含字体文件。
+优先使用设备已安装的 Tamil MN；未安装时回退到 Times New Roman / 宋体。个人主页源码不包含 Tamil MN 字体文件。两个独立项目页自托管 Inter，许可证位于各自 `assets/Inter-LICENSE.txt`。
 
 Scholar 引用数为 2026-12-02 核对的快照：SpikeReveal 18 次、SpikeMM 2 次；其余条目只显示 Scholar 链接，不填造引用数。更新 `_bibliography/papers.bib` 中的 `citation_count` 时，同步更新 `_layouts/bib.liquid` 中的核对日期。
+
+## 项目页素材
+
+SpikePhys 与 FocalEvents 只提交网页、裁剪的研究配图及字体。原始稿件 PDF 留在本机；项目页和首页入口不展示投稿去向、审稿状态或 PDF 下载。两页按要求只展示北京大学，并标注 Zhaofei Yu 为通讯作者。

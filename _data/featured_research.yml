@@ -1,0 +1,25 @@
+- name: SpikePhys
+  title: "SpikePhys: Motion-Aware Physics-Informed Neural Fields for Self-Supervised Spike Camera Reconstruction"
+  path: /spikephys/
+  preview: /spikephys/assets/neural-fields.png
+  preview_alt: SpikePhys jointly models irradiance and motion using the physics of spike formation.
+  authors:
+    - Baoyue Zhang
+    - Yuyang Huang
+    - Wenxuan Liu
+    - Zhaofei Yu
+  corresponding: Zhaofei Yu
+  description: Joint recovery of motion and irradiance from raw spike streams, with physics-based self-supervision and continuous neural fields.
+- name: FocalEvents
+  title: "FocalEvents: Learning In-Focus Imaging from Real Defocused Events"
+  path: /focalevents/
+  preview: /focalevents/assets/teaser.png
+  preview_alt: FocalEvents reconstructs an in-focus image from defocused event recordings.
+  authors:
+    - Baoyue Zhang
+    - Changqing Su
+    - Bo Xiong
+    - Wenxuan Liu
+    - Zhaofei Yu
+  corresponding: Zhaofei Yu
+  description: In-focus reconstruction from real defocused events with FocusSet and the DefocusEvent-MNIST dataset.

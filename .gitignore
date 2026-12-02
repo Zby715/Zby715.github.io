@@ -6,3 +6,7 @@ vendor/
 node_modules/
 .DS_Store
 al-folio-upgrade-report.md
+
+# Project manuscripts are not public assets.
+/spikephys/**/*.pdf
+/focalevents/**/*.pdf

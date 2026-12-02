@@ -37,6 +37,13 @@ layout: default
   <section class="home-section updates" aria-labelledby="updates-title">
     <div class="section-heading"><h2 id="updates-title">Recent updates</h2></div>
     <div class="update-row">
+      <time datetime="2026-12">Dec 2026</time>
+      <p>
+        Project pages for <a href="{{ '/spikephys/' | relative_url }}">SpikePhys</a> and
+        <a href="{{ '/focalevents/' | relative_url }}">FocalEvents</a> are now available.
+      </p>
+    </div>
+    <div class="update-row">
       <time datetime="2026-11">Nov 2026</time>
       <p>
         <a href="https://foveawam.github.io/">FoveaWAM</a>, our work on role-aware 4D world-action modeling for dynamic manipulation, is available on
@@ -50,6 +57,7 @@ layout: default
       </p>
     </div>
   </section>
+  {% include featured_research.liquid %}
   <section class="home-section" aria-labelledby="publications-title">
     <div class="section-heading">
       <h2 id="publications-title">Selected publications</h2>

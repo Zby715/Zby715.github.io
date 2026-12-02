@@ -7,6 +7,8 @@ nav: true
 nav_order: 2
 ---
 
+{% include featured_research.liquid %}
+
 ### UAV Circular Obstacle Autonomous Navigation System (2021 - 2022)
 
 **Project Lead，Supervised by Professor Xin Yang**  
@@ -33,4 +35,4 @@ This research explores a novel paradigm for autonomous robotic perception using 
 
 ## Recent research
 
-[FoveaWAM](https://foveawam.github.io/): role-aware 4D world-action modeling for dynamic manipulation. See the [publication list](/publications/) for all four papers.
+[FoveaWAM](https://foveawam.github.io/): role-aware 4D world-action modeling for dynamic manipulation. See the [publication list](/publications/) for the papers and available resources.
