@@ -1,0 +1,36 @@
+<section class="home-section home-projects" id="projects" aria-labelledby="projects-title">
+  <div class="section-heading"><h2 id="projects-title">Projects</h2></div>
+  {% for project in site.data.projects %}
+    <article class="project-entry project-{{ project.color }}">
+      <div class="project-labels">
+        <span class="color-tag tag-{{ project.color }}">{{ project.period }}</span><span class="role-label">{{ project.role }}</span>
+      </div>
+      <h3>{{ project.title }}</h3>
+      <p class="project-supervisor">Supervised by {{ project.supervisor }}</p>
+      <p>{{ project.description }}</p>
+      <div class="project-achievements">
+        <h4>Key achievements</h4>
+        <ul>
+          {% for achievement in project.achievements %}
+            <li>{{ achievement }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </article>
+  {% endfor %}
+</section>
+<section class="home-section research-experience" aria-labelledby="experience-title">
+  <div class="section-heading"><h2 id="experience-title">Research experience</h2></div>
+  <article class="project-entry project-green">
+    <div class="project-labels"><span class="color-tag tag-green">2023–2025</span><span class="role-label">Lead Author</span></div>
+    <h3>Real-time Low-latency Detection for Autonomous Robots with a Neuromorphic Spike Camera</h3>
+    <p class="project-supervisor">Corresponding Author: Zhaofei Yu</p>
+    <p>
+      This research explores a novel paradigm for autonomous robotic perception using neuromorphic cameras. The system boasts a low-latency response
+      of less than 6 ms, offering over 300 Hz of system response frequency, enabling high-speed machine perception.
+    </p>
+    <div class="metric-tags">
+      <span class="color-tag tag-green">&lt; 6 ms latency</span><span class="color-tag tag-blue">&gt; 300 Hz response</span>
+    </div>
+  </article>
+</section>

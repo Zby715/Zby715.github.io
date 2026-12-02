@@ -1,0 +1,7 @@
+_site
+node_modules
+vendor
+Gemfile.lock
+.al-folio-overrides.yml
+al-folio-upgrade-report.md
+pnpm-lock.yaml

@@ -1,0 +1,95 @@
+---
+---
+{% if entry.arxiv %}
+  {% assign paper_url = entry.arxiv | prepend: 'https://arxiv.org/abs/' %}
+{% else %}
+  {% assign paper_url = entry.html %}
+{% endif %}
+<article class="paper" id="{{ entry.key }}">
+  <div class="paper-label">
+    <span class="venue-badge {% if entry.abbr == 'NeurIPS' %}venue-conference{% else %}venue-preprint{% endif %}">{{ entry.abbr }}</span>
+    {% if entry.preview %}
+      <a class="paper-thumbnail" href="{{ paper_url }}" aria-label="View {{ entry.title | escape }}">
+        <img
+          src="{{ entry.preview | prepend: '/assets/img/publications/' | relative_url }}"
+          alt="{{ entry.preview_alt | escape }}"
+          loading="lazy"
+          decoding="async"
+          width="660"
+          height="400"
+        >
+      </a>
+    {% endif %}
+    <span class="paper-year">{{ entry.year }}</span>
+  </div>
+  <div class="paper-content">
+    <h3>
+      <a href="{{ paper_url }}">{{ entry.title }}</a>
+    </h3>
+    <p class="authors">
+      {% for author in entry.author_array %}
+        {%- capture author_name -%}{{ author.first }} {{ author.last }}{%- endcapture -%}
+        {%- assign author_url = site.data.coauthors[author_name] -%}
+        {%- if author.first == 'Baoyue' and author.last == 'Zhang' -%}
+          <strong>{{ author_name }}</strong>
+        {%- elsif author_url -%}
+          <a href="{{ author_url }}">{{ author_name }}</a>
+        {%- else -%}
+          {{ author_name }}
+        {%- endif -%}
+        {%- unless forloop.last %}, {% endunless %}
+      {% endfor %}
+    </p>
+    <p class="venue">
+      {% if entry.booktitle %}{{ entry.booktitle }}{% else %}{{ entry.note }}{% endif %}, {{ entry.year }}
+    </p>
+    <div class="paper-actions">
+      <div class="paper-links" aria-label="Resources for {{ entry.title | escape }}">
+        <a href="{{ paper_url }}">
+          {%- if entry.arxiv %}arXiv{% else %}Paper{% endif -%}
+        </a>
+        {% if entry.pdf -%}
+          <a href="{{ entry.pdf }}">PDF</a>
+        {%- endif %}
+        {% if entry.website -%}
+          <a href="{{ entry.website }}">Project</a>
+        {%- endif %}
+        {% if entry.code -%}
+          <a href="{{ entry.code }}">Code</a>
+        {%- endif %}
+      </div>
+      <div class="paper-extra">
+        {% if entry.abstract %}
+          <details>
+            <summary>Summary</summary>
+            <p>{{ entry.abstract }}</p>
+          </details>
+        {% endif %}
+        <details>
+          <summary>BibTeX</summary>
+          <pre><code>{{ entry.bibtex | hideCustomBibtex | escape }}</code></pre>
+        </details>
+      </div>
+    </div>
+    {% if entry.google_scholar_id %}
+      <div class="paper-metrics">
+        <a
+          class="scholar-badge"
+          href="{% if entry.cited_by_id %}https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites={{ entry.cited_by_id }}{% else %}https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=hMcKPrUAAAAJ&amp;citation_for_view=hMcKPrUAAAAJ:{{ entry.google_scholar_id }}{% endif %}"
+          aria-label="Google Scholar{% if entry.citation_count %}: {{ entry.citation_count }} citations, checked December 2, 2026{% endif %}"
+          title="{% if entry.citation_count %}Citations checked on December 2, 2026{% else %}View on Google Scholar{% endif %}"
+        >
+          <span class="scholar-label">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3Zm-7 9.2V17c0 2.2 3.13 4 7 4s7-1.8 7-4v-4.8L12 16l-7-3.8Z"/>
+            </svg>
+            scholar</span
+          >
+          {%- if entry.citation_count -%}
+            <span class="scholar-count">{{ entry.citation_count }}</span>
+          {%- endif %}
+        </a>
+      </div>
+    {% endif %}
+  </div>
+</article>

@@ -1,0 +1,6 @@
+{
+  "plugins": ["@shopify/prettier-plugin-liquid"],
+  "printWidth": 150,
+  "tabWidth": 2,
+  "overrides": [{ "files": ["*.liquid"], "options": { "parser": "liquid-html" } }]
+}

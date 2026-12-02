@@ -1,96 +1,49 @@
-# Academic Pages
-**Academic Pages is a GitHub Pages template for personal and professional portfolio-oriented websites.**
+# Baoyue Zhang — 个人学术主页
 
-![Academic Pages template example](images/themes/homepage-light.png "Academic Pages template example")
+以 al-folio 1.x 为基础，使用Tamil MN 字体与 al-folio 论文缩略图排版，配合紫色学术链接、彩色刊会标签和引用徽章。目标网址为 https://zby715.github.io/。
 
-# Getting Started
+## 日常更新
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Click the "Use this template" button in the top right.
-1. On the "New repository" page, enter your public repository name as "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and add your content.
-1. Upload any files (like PDFs, .zip files, etc.) to the `files/` directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+- `_pages/about.md`：原有个人介绍正文。
+- `_data/projects.yml`：首页完整项目数据与获奖信息。
+- `_pages/research.md`：原有项目说明、获奖信息和研究经历。
+- `_pages/biography.md`：完整保留旧首页正文，访问路径 `/biography/`。
+- `_pages/cv.md`：教育与研究经历。
+- `_bibliography/papers.bib`：论文数据；首页与 Publications 页面共用。
+- `_layouts/profile.liquid`：首页结构和教育信息。
+- `assets/css/academic.css`：配色、字体、间距与手机布局。
+- `assets/img/profile.png`：保留的个人照片。
 
-See more info at https://academicpages.github.io/
+论文来自 Google Scholar 的 4 条记录，并通过原文核对。预印本与正式会议论文分别标明。来源和模板版权见 `CREDITS.md` 和 `LICENSE`。
 
-## Running locally
+## 本地运行
 
-When you are initially working on your website, it is very useful to be able to preview the changes locally before pushing them to GitHub. To work locally you will need to:
+使用 Ruby 3.3.9 或兼容版本：
 
-1. Clone the repository and made updates as detailed above.
-
-### Using a different IDE
-1. Make sure you have ruby-dev, bundler, and nodejs installed
-    
-    On most Linux distribution and [Windows Subsystem Linux](https://learn.microsoft.com/en-us/windows/wsl/about) the command is:
-    ```bash
-    sudo apt install ruby-dev ruby-bundler nodejs
-    ```
-    If you see error `Unable to locate package ruby-bundler`, `Unable to locate package nodejs `, run the following:
-    ```bash
-    sudo apt update && sudo apt upgrade -y
-    ```
-    then try run `sudo apt install ruby-dev ruby-bundler nodejs` again.
-
-    On MacOS the commands are:
-    ```bash
-    brew install ruby
-    brew install node
-    gem install bundler
-    ```
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-
-    If you see file permission error like `Fetching bundler-2.6.3.gem ERROR:  While executing gem (Gem::FilePermissionError) You don't have write permissions for the /var/lib/gems/3.2.0 directory.` or `Bundler::PermissionError: There was an error while trying to write to /usr/local/bin.`
-    Install Gems Locally (Recommended):
-    ```bash
-    bundle config set --local path 'vendor/bundle'
-    ```
-    then try run `bundle install` again. If succeeded, you should see a folder called `vendor` and `.bundle`.
-
-1. Run `jekyll serve -l -H localhost` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change to Markdown (*.md) and HTML files, while changes to the core template and configuration (i.e., `_config.yml`) will require stoping and restarting Jekyll.
-    You may also try `bundle exec jekyll serve -l -H localhost` to ensure jekyll to use specific dependencies on your own local machine.
-
-If you are running on Linux it may be necessary to install some additional dependencies prior to being able to run locally: `sudo apt install build-essential gcc make`
-
-## Using Docker
-
-Working from a different OS, or just want to avoid installing dependencies? You can use the provided `Dockerfile` to build a container that will run the site for you if you have [Docker](https://www.docker.com/) installed.
-
-You can build and execute the container by running the following command in the repository:
-
-```bash
-chmod -R 777 .
-docker compose up
+```sh
+bundle install
+bundle exec jekyll serve --host 127.0.0.1
 ```
 
-You should now be able to access the website from `localhost:4000`.
+打开 http://127.0.0.1:4000/。生产构建使用 `bundle exec jekyll build`，结果位于 `_site/`。
 
-### Using the DevContainer in VS Code
+## GitHub Pages
 
-If you are using [Visual Studio Code](https://code.visualstudio.com/) you can use the [Dev Container](https://code.visualstudio.com/docs/devcontainers/containers) that comes with this Repository. Normally VS Code detects that a development container configuration is available and asks you if you want to use the container. If this doesn't happen you can manually start the container by **F1->DevContainer: Reopen in Container**. This restarts your VS Code in the container and automatically hosts your academic page locally on http://localhost:4000. All changes will be updated live to that page after a few seconds.
+仓库的 Pages 构建来源应设置为 **GitHub Actions**。提交到 `master` 或 `main` 后，`.github/workflows/pages.yml` 构建并发布到原网址。`_config.yml` 已设置正确的 `url` 和空 `baseurl`。
 
-# Maintenance
+## 模板维护
 
-Bug reports and feature requests to the template should be [submitted via GitHub](https://github.com/academicpages/academicpages.github.io/issues/new/choose). For questions concerning how to style the template, please feel free to start a [new discussion on GitHub](https://github.com/academicpages/academicpages.github.io/discussions).
+`al_folio_core` 固定为 1.0.15。保留原 MIT 许可证。三个有意定制的模板文件为 `_includes/head.liquid`、`_includes/header.liquid` 与 `_layouts/bib.liquid`；升级模板后运行：
 
-This repository was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License (see LICENSE.md). It is currently being maintained by [Robert Zupko](https://github.com/rjzupkoii) and additional maintainers would be welcomed.
+```sh
+bundle exec al-folio upgrade audit --no-fail
+bundle exec al-folio upgrade overrides audit
+```
 
-## Bugfixes and enhancements
+不要把本地依赖目录、`.bundle/` 或 `node_modules/` 提交到仓库。
 
-If you have bugfixes and enhancements that you would like to submit as a pull request, you will need to [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) this repository as opposed to using it as a template. This will also allow you to [synchronize your copy](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) of template to your fork as well.
+## 字体与引用徽章
 
-Unfortunately, one logistical issue with a template theme like Academic Pages that makes it a little tricky to get bug fixes and updates to the core theme. If you use this template and customize it, you will probably get merge conflicts if you attempt to synchronize. If you want to save your various .yml configuration files and markdown files, you can delete the repository and fork it again. Or you can manually patch.
+优先使用设备已安装的 Tamil MN；未安装时回退到 Times New Roman / 宋体。源码不包含字体文件。
 
----
-<div align="center">
-    
-![pages-build-deployment](https://github.com/academicpages/academicpages.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)
-[![GitHub contributors](https://img.shields.io/github/contributors/academicpages/academicpages.github.io.svg)](https://github.com/academicpages/academicpages.github.io/graphs/contributors)
-[![GitHub release](https://img.shields.io/github/v/release/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/releases/latest)
-[![GitHub license](https://img.shields.io/github/license/academicpages/academicpages.github.io?color=blue)](https://github.com/academicpages/academicpages.github.io/blob/master/LICENSE)
-
-[![GitHub stars](https://img.shields.io/github/stars/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io)
-[![GitHub forks](https://img.shields.io/github/forks/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/fork)
-</div>
+Scholar 引用数为 2026-12-02 核对的快照：SpikeReveal 18 次、SpikeMM 2 次；其余条目只显示 Scholar 链接，不填造引用数。更新 `_bibliography/papers.bib` 中的 `citation_count` 时，同步更新 `_layouts/bib.liquid` 中的核对日期。

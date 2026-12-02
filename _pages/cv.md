@@ -1,64 +1,50 @@
 ---
-layout: archive
-title: "CV"
+layout: page
+title: CV
 permalink: /cv/
-author_profile: true
-redirect_from:
-  - /resume
+description: Baoyue Zhang · Peking University
+nav: true
+nav_order: 3
 ---
 
-{% include base_path %}
+<p class="page-intro"><a href="mailto:byzhang@stu.pku.edu.cn">byzhang@stu.pku.edu.cn</a> · Beijing, China</p>
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+## Education
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+### Peking University
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+**2024–Present · Ph.D. in Computer Science and Technology**  
+Institute for Artificial Intelligence and School of Computer Science.  
+Advisor: Prof. Zhaofei Yu. Research: neuromorphic vision and embodied AI.
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+### Dalian University of Technology
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+**2020–2024 · B.S. in Computer Science and Technology**  
+Mentors: Prof. Xin Yang and Prof. Qi Xu.
+
+## Research interests
+
+Neuromorphic vision, embodied AI, high-speed robotic perception, and autonomous systems.
+
+## Research experience
+
+**2023–2025 · Real-time low-latency detection for autonomous robots with a neuromorphic spike camera**  
+Research on low-latency perception for autonomous robots using neuromorphic cameras, with Prof. Zhaofei Yu.
+
+**2022–2023 · Dynamic obstacle avoidance for UAVs**  
+Project lead. Event cameras, convolutional neural networks, and spiking neural networks. Supervised by Prof. Xin Yang.
+
+**2021–2022 · UAV circular obstacle autonomous navigation**  
+Project lead. Visual perception and flight control in simulation and real environments. Supervised by Prof. Xin Yang.
+
+## Honors and awards
+
+- Outstanding Graduate, Dalian City, 2024.
+- Outstanding Graduate, Dalian University of Technology, 2024.
+- National Champion, RoboMaster UAV Smart Perception Competition, 2022.
+- Second place, Huawei ICT Competition, national level.
+- 7th place, “Intelligent Flying” UAV Smart Perception Competition, 2021.
+
+## Publications
+
+See the [publication list](/publications/) and [Google Scholar](https://scholar.google.com/citations?user=hMcKPrUAAAAJ&hl=en).

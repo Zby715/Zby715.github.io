@@ -1,0 +1,78 @@
+---
+layout: default
+---
+<div class="academic-home">
+  <section class="profile-intro" aria-labelledby="profile-name">
+    <div class="intro-copy">
+      <p class="eyebrow">PEKING UNIVERSITY</p>
+      <h1 id="profile-name"><strong>Baoyue</strong> Zhang <span lang="zh">张宝月</span></h1>
+      <p class="position">Ph.D. Student in Computer Science</p>
+      <p class="affiliation">Institute for Artificial Intelligence · School of Computer Science</p>
+      <div class="biography">{{ content }}</div>
+      <div class="profile-links" aria-label="Contact and academic profiles">
+        <a href="mailto:byzhang@stu.pku.edu.cn">Email</a>
+        <a href="https://scholar.google.com/citations?user=hMcKPrUAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://github.com/Zby715">GitHub</a>
+        <a href="#projects">Projects</a>
+        <a href="{{ '/cv/' | relative_url }}">Curriculum vitae</a>
+      </div>
+    </div>
+    <figure class="portrait">
+      <img src="{{ '/assets/img/profile.png' | relative_url }}" alt="Baoyue Zhang" width="1279" height="1279" fetchpriority="high">
+      <figcaption>Beijing, China</figcaption>
+    </figure>
+  </section>
+  <section class="research-statement" aria-label="Research interests">
+    <span class="section-label">RESEARCH INTERESTS</span>
+    <div class="interest-tags">
+      <span class="color-tag tag-blue">Neuromorphic vision</span><span class="color-tag tag-violet">Embodied AI</span
+      ><span class="color-tag tag-green">Robotic perception</span>
+    </div>
+  </section>
+  <section class="home-section updates" aria-labelledby="updates-title">
+    <div class="section-heading"><h2 id="updates-title">Recent updates</h2></div>
+    <div class="update-row">
+      <time datetime="2026-11">Nov 2026</time>
+      <p>
+        <a href="https://foveawam.github.io/">FoveaWAM</a>, our work on role-aware 4D world-action modeling for dynamic manipulation, is available on
+        arXiv.
+      </p>
+    </div>
+    <div class="update-row">
+      <time datetime="2025-07">Jul 2025</time>
+      <p>
+        Our preprint on <a href="https://doi.org/10.21203/rs.3.rs-5491257/v1">rapid ghost pedestrian detection with spike vision</a> is available.
+      </p>
+    </div>
+  </section>
+  <section class="home-section" aria-labelledby="publications-title">
+    <div class="section-heading">
+      <h2 id="publications-title">Selected publications</h2>
+      <a class="text-link" href="{{ '/publications/' | relative_url }}">All publications</a>
+    </div>
+    <div class="publications selected-publications">{% bibliography --group_by none --query @*[selected=true]* %}</div>
+  </section>
+  {% include home_projects.liquid %}
+  <section class="home-section education" aria-labelledby="education-title">
+    <div class="section-heading"><h2 id="education-title">Education</h2></div>
+    <div class="education-row">
+      <span class="date color-tag tag-blue">2024 — Present</span>
+      <div>
+        <h3>Peking University</h3>
+        <p>Ph.D. in Computer Science and Technology</p>
+        <p class="secondary">School of Computer Science and Technology, Peking University</p>
+        <p class="secondary">Research Focus: Neuromorphic Vision and Embodied AI</p>
+        <p class="secondary">Advised by Prof. Zhaofei Yu</p>
+      </div>
+    </div>
+    <div class="education-row">
+      <span class="date color-tag tag-violet">2020 — 2024</span>
+      <div>
+        <h3>Dalian University of Technology</h3>
+        <p>B.S. in Computer Science and Technology</p>
+        <p class="secondary">School of Computer Science, Dalian University of Technology</p>
+        <p class="education-award">Outstanding Graduate, Dalian City; Outstanding Graduate, Dalian University of Technology</p>
+      </div>
+    </div>
+  </section>
+</div>
