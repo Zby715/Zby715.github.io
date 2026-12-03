@@ -32,7 +32,3 @@ In this project, the dynamic detection of high-speed obstacles was enhanced by l
 
 **Lead Author, Corresponding Author: Zhaofei Yu**  
 This research explores a novel paradigm for autonomous robotic perception using neuromorphic cameras. The system boasts a low-latency response of less than 6 ms, offering over 300 Hz of system response frequency, enabling high-speed machine perception.
-
-## Recent research
-
-[FoveaWAM](https://foveawam.github.io/): role-aware 4D world-action modeling for dynamic manipulation. See the [publication list](/publications/) for the papers and available resources.
